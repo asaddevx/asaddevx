@@ -140,7 +140,7 @@ MongoDB • Supabase • PostgreSQL • Firebase
 
 <div align="center">
   <p><strong>SYSTEMS_STATUS: ACTIVE 🟢</strong></p>
-  <p>Let's build something disruptive. 🚀 </p>
+  <p>Let's build something disruptive. 🚀</p>
 
   <a href="https://asad-lime-six.vercel.app/">
     <img src="https://img.shields.io/badge/VIEW_PORTFOLIO-282c34?style=for-the-badge&logo=vercel&logoColor=61AFEF" alt="Portfolio" />
@@ -153,8 +153,11 @@ MongoDB • Supabase • PostgreSQL • Firebase
   <a href="mailto:asadullah.devop@gmail.com">
     <img src="https://img.shields.io/badge/SEND_EMAIL-282c34?style=for-the-badge&logo=gmail&logoColor=E06C75" alt="Email" />
   </a>
+  &nbsp;
+  <a href="https://wa.me/923039566670" target="_blank">
+    <img src="https://img.shields.io/badge/WHATSAPP-282c34?style=for-the-badge&logo=whatsapp&logoColor=25D366" alt="WhatsApp" />
+  </a>
 </div>
-
 
 
 
